@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DZ7", "DZ7\DZ7.csproj", "{52382670-F4D1-402B-87ED-A5CD7C4FDEF4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tymakov_DZ7", "Tymakov_DZ7\Tymakov_DZ7.csproj", "{DA29F640-A140-41B0-BFC9-9AABE5BF49CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{52382670-F4D1-402B-87ED-A5CD7C4FDEF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52382670-F4D1-402B-87ED-A5CD7C4FDEF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52382670-F4D1-402B-87ED-A5CD7C4FDEF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52382670-F4D1-402B-87ED-A5CD7C4FDEF4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA29F640-A140-41B0-BFC9-9AABE5BF49CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA29F640-A140-41B0-BFC9-9AABE5BF49CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA29F640-A140-41B0-BFC9-9AABE5BF49CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA29F640-A140-41B0-BFC9-9AABE5BF49CC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BA888229-F68F-43AA-9AB7-688A4D7023BB}
+	EndGlobalSection
+EndGlobal
